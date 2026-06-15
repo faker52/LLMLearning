@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Mango Challenge large/runtime files
+mango_challenge/data/
+mango_challenge/models/
+mango_challenge/frame_cache/
+mango_challenge/logs/
+mango_challenge/outputs/
+
+# Local clutter
+.DS_Store
